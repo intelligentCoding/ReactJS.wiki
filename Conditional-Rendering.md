@@ -1,3 +1,4 @@
+We can not use If/else but we can use Ternary statement. 
 ```javascript
 {this.state.showPersons ? (
           <div>
