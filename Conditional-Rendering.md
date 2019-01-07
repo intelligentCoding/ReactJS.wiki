@@ -1,4 +1,4 @@
-``javascript
+```javascript
 {this.state.showPersons ? (
           <div>
             <Person
